@@ -39,7 +39,7 @@ jobs:
 
       - run: npm run build
 
-      - run: cd output/prod && npm publish
+      - run: cd output/prod && npm publish --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.PUBLISH_NPM_TOKEN }}
 
@@ -52,17 +52,17 @@ jobs:
         with:
           node-version: 16
           registry-url: https://npm.pkg.github.com/
-          scope: '@taozhi8833998'
+          scope: '@YaroCabbage'
 
       - run: npm install
 
       - name: Update package.json name
-        run: sed -i '2,2s/node-sql-parser/@taozhi8833998\/node-sql-parser/g' package.json
+        run: sed -i '2,2s/node-sql-parser-etypes/@YaroCabbage\/node-sql-parser-etypes/g' package.json
 
-      - run: echo registry=https://npm.pkg.github.com/taozhi8833998 >> .npmrc
+      - run: echo registry=https://npm.pkg.github.com/YaroCabbage >> .npmrc
 
       - run: npm run build
 
-      - run: cd output/prod && npm publish
+      - run: cd output/prod && npm publish --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.PUBLISH_GITHUB_TOKEN }}

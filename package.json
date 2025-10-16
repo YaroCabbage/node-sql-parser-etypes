@@ -1,6 +1,6 @@
 {
-  "name": "node-sql-parser",
-  "version": "5.3.13",
+  "name": "node-sql-parser-etypes",
+  "version": "5.3.14",
   "description": "simple node sql parser",
   "main": "index.js",
   "types": "types.d.ts",
@@ -17,7 +17,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/taozhi8833998/node-sql-parser.git"
+    "url": "git+https://github.com/YaroCabbage/node-sql-parser-etypes.git"
   },
   "pre-commit": "coverLocal",
   "keywords": [
@@ -28,10 +28,11 @@
     "nodejs",
     "node-parser",
     "node-sql-parser",
+    "node-sql-parser-etypes",
     "ast",
     "sql-ast"
   ],
-  "author": "taozhi8833998 <taozhi8833998@163.com>",
+  "author": "taozhi8833998 <taozhi8833998@163.com>, YaroCabbage <thecabbage.yaroslav@gmail.com>",
   "files": [
     "ast/",
     "build",
@@ -47,9 +48,9 @@
   ],
   "license": "Apache-2.0",
   "bugs": {
-    "url": "https://github.com/taozhi8833998/node-sql-parser/issues"
+    "url": "https://github.com/YaroCabbage/node-sql-parser/issues"
   },
-  "homepage": "https://github.com/taozhi8833998/node-sql-parser#readme",
+  "homepage": "https://github.com/YaroCabbage/node-sql-parser#readme",
   "engines": {
     "node": ">=8"
   },
